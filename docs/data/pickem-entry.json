@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08T11:06:08Z",
+ "fetched": "2026-12-10T21:00:05Z",
  "picks": {
   "1746df50-52cd-11f1-9faa-c3495999c3c1": {
    "out": "1746df52-52cd-11f1-9faa-c3495999c3c1",
@@ -775,7 +775,7 @@
   },
   "1aad62e0-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1aad62e1-52cd-11f1-9f21-bf39e498b3db",
-   "conf": 10
+   "conf": 9
   },
   "1aadd810-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1aadd812-52cd-11f1-9f21-bf39e498b3db",
@@ -791,19 +791,19 @@
   },
   "1aae9b60-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1aae9b61-52cd-11f1-9f21-bf39e498b3db",
-   "conf": 7
+   "conf": 4
   },
   "1aaec270-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1aaec272-52cd-11f1-9f21-bf39e498b3db",
-   "conf": 5
+   "conf": 6
   },
   "1aaf1090-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1aaf1091-52cd-11f1-9f21-bf39e498b3db",
-   "conf": 2
+   "conf": 5
   },
   "1aaf5eb0-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1aaf5eb2-52cd-11f1-9f21-bf39e498b3db",
-   "conf": 9
+   "conf": 10
   },
   "1aafacd0-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1aafacd2-52cd-11f1-9f21-bf39e498b3db",
@@ -811,7 +811,7 @@
   },
   "1aaffaf0-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1aaffaf2-52cd-11f1-9f21-bf39e498b3db",
-   "conf": 6
+   "conf": 7
   },
   "1ab02200-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1ab02201-52cd-11f1-9f21-bf39e498b3db",
@@ -827,7 +827,7 @@
   },
   "1ab0e550-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1ab0e551-52cd-11f1-9f21-bf39e498b3db",
-   "conf": 4
+   "conf": 2
   },
   "1ab13370-52cd-11f1-9f21-bf39e498b3db": {
    "out": "1ab13372-52cd-11f1-9f21-bf39e498b3db",
