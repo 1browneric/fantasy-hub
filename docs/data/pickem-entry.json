@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T11:06:06Z",
+ "fetched": "2026-12-22T11:06:05Z",
  "picks": {
   "1746df50-52cd-11f1-9faa-c3495999c3c1": {
    "out": "1746df52-52cd-11f1-9faa-c3495999c3c1",
@@ -835,35 +835,35 @@
   },
   "1aee3c70-52cd-11f1-803c-c57af355fd63": {
    "out": "1aee3c71-52cd-11f1-803c-c57af355fd63",
-   "conf": 15
+   "conf": 13
   },
   "1aeed8b0-52cd-11f1-803c-c57af355fd63": {
    "out": "1aeed8b1-52cd-11f1-803c-c57af355fd63",
-   "conf": 14
+   "conf": 15
   },
   "1aef26d0-52cd-11f1-803c-c57af355fd63": {
    "out": "1aef26d2-52cd-11f1-803c-c57af355fd63",
-   "conf": 5
+   "conf": 4
   },
   "1aef4de0-52cd-11f1-803c-c57af355fd63": {
    "out": "1aef4de2-52cd-11f1-803c-c57af355fd63",
    "conf": 16
   },
   "1aef9c00-52cd-11f1-803c-c57af355fd63": {
-   "out": "1aef9c02-52cd-11f1-803c-c57af355fd63",
+   "out": "1aef9c01-52cd-11f1-803c-c57af355fd63",
    "conf": 1
   },
   "1aefea20-52cd-11f1-803c-c57af355fd63": {
    "out": "1aefea22-52cd-11f1-803c-c57af355fd63",
-   "conf": 4
+   "conf": 3
   },
   "1af01130-52cd-11f1-803c-c57af355fd63": {
    "out": "1af01132-52cd-11f1-803c-c57af355fd63",
-   "conf": 3
+   "conf": 2
   },
   "1af08660-52cd-11f1-803c-c57af355fd63": {
    "out": "1af08662-52cd-11f1-803c-c57af355fd63",
-   "conf": 11
+   "conf": 12
   },
   "1af0ad70-52cd-11f1-803c-c57af355fd63": {
    "out": "1af0ad72-52cd-11f1-803c-c57af355fd63",
@@ -871,30 +871,94 @@
   },
   "1af122a0-52cd-11f1-803c-c57af355fd63": {
    "out": "1af122a1-52cd-11f1-803c-c57af355fd63",
-   "conf": 8
+   "conf": 7
   },
   "1af170c0-52cd-11f1-803c-c57af355fd63": {
    "out": "1af170c2-52cd-11f1-803c-c57af355fd63",
-   "conf": 2
+   "conf": 5
   },
   "1af197d0-52cd-11f1-803c-c57af355fd63": {
    "out": "1af197d1-52cd-11f1-803c-c57af355fd63",
-   "conf": 6
+   "conf": 9
   },
   "1af1e5f0-52cd-11f1-803c-c57af355fd63": {
    "out": "1af1e5f1-52cd-11f1-803c-c57af355fd63",
-   "conf": 12
+   "conf": 11
   },
   "1af23410-52cd-11f1-803c-c57af355fd63": {
    "out": "1af23412-52cd-11f1-803c-c57af355fd63",
-   "conf": 9
+   "conf": 6
   },
   "1af25b20-52cd-11f1-803c-c57af355fd63": {
    "out": "1af25b22-52cd-11f1-803c-c57af355fd63",
-   "conf": 7
+   "conf": 8
   },
   "1af2a940-52cd-11f1-803c-c57af355fd63": {
    "out": "1af2a942-52cd-11f1-803c-c57af355fd63",
+   "conf": 14
+  },
+  "1b28d470-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b28d471-52cd-11f1-803c-c57af355fd63",
+   "conf": 16
+  },
+  "1b2970b0-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2970b2-52cd-11f1-803c-c57af355fd63",
+   "conf": 8
+  },
+  "1b29bed0-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b29bed1-52cd-11f1-803c-c57af355fd63",
+   "conf": 6
+  },
+  "1b2a0cf0-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2a0cf2-52cd-11f1-803c-c57af355fd63",
+   "conf": 9
+  },
+  "1b2a3400-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2a3401-52cd-11f1-803c-c57af355fd63",
+   "conf": 5
+  },
+  "1b2aa930-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2aa931-52cd-11f1-803c-c57af355fd63",
+   "conf": 15
+  },
+  "1b2ad040-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2ad042-52cd-11f1-803c-c57af355fd63",
+   "conf": 14
+  },
+  "1b2b1e60-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2b1e61-52cd-11f1-803c-c57af355fd63",
+   "conf": 3
+  },
+  "1b2b6c80-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2b6c81-52cd-11f1-803c-c57af355fd63",
+   "conf": 11
+  },
+  "1b2bbaa0-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2bbaa2-52cd-11f1-803c-c57af355fd63",
+   "conf": 12
+  },
+  "1b2c08c0-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2c08c2-52cd-11f1-803c-c57af355fd63",
+   "conf": 1
+  },
+  "1b2c2fd0-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2c2fd2-52cd-11f1-803c-c57af355fd63",
+   "conf": 2
+  },
+  "1b2c7df0-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2c7df2-52cd-11f1-803c-c57af355fd63",
+   "conf": 4
+  },
+  "1b2ca500-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2ca501-52cd-11f1-803c-c57af355fd63",
+   "conf": 7
+  },
+  "1b2cf320-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2cf321-52cd-11f1-803c-c57af355fd63",
+   "conf": 10
+  },
+  "1b2d1a30-52cd-11f1-803c-c57af355fd63": {
+   "out": "1b2d1a32-52cd-11f1-803c-c57af355fd63",
    "conf": 13
   }
  }
